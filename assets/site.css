@@ -1991,21 +1991,6 @@ html[data-theme="eye"] .theme-segment-thumb {
   }
 }
 
-@media (max-width: 560px) {
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 20px 16px;
-  }
-
-  .footer-brand {
-    grid-column: 1 / -1;
-  }
-
-  .footer-col:last-child {
-    grid-column: 1 / -1;
-  }
-}
-
 /* 统一剩余的字重、字距和大写标签：标题 600，标签/按钮 500。 */
 h2,
 h3,
@@ -2086,4 +2071,15 @@ h3,
   color: var(--accent);
   font-weight: 500;
   letter-spacing: 0;
+}
+
+/* 手机端主题轮换只显示“下一个主题”的一个图标。
+   旧的两主题规则还留着 dark→sun，必须在三主题规则之后显式关掉。 */
+html[data-theme="dark"] .theme-icon-sun,
+html[data-theme="dark"] .theme-icon-moon,
+html[data-theme="light"] .theme-icon-sun,
+html[data-theme="light"] .theme-icon-eye,
+html[data-theme="eye"] .theme-icon-moon,
+html[data-theme="eye"] .theme-icon-eye {
+  display: none;
 }
