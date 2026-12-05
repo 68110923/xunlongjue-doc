@@ -6,7 +6,7 @@
   /* ── 主题（与 web 端一致：手机单图标轮换，桌面三选）────────────── */
   var themeRoot = document.querySelector("[data-theme-switch]");
   var THEME_ORDER = ["light", "dark", "eye"];
-  var THEME_COLORS = { light: "#f7f7f5", dark: "#0d0f11", eye: "#f1ebde" };
+  var THEME_COLORS = { light: "#f2f2f7", dark: "#000000", eye: "#f1ebde" };
   var THEME_LABELS = { light: "暗色", dark: "护眼", eye: "亮色" };
 
   function currentTheme() {

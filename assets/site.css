@@ -4,33 +4,33 @@
    ========================================================================== */
 
 :root {
-  /* 公开站：暖纸中性底 + 青铜单一强调色；行情语义仍红涨绿跌。 */
-  --bg: #f7f7f5;
-  --bg-subtle: #fbfbfa;
+  /* iOS 亮色：分组灰画布 + 纯白卡片；品牌仍是青铜色。 */
+  --bg: #f2f2f7;
+  --bg-subtle: #fbfbfd;
   --surface: #ffffff;
-  --surface-2: #f0f1ef;
-  --border: #e3e4e1;
-  --border-strong: #cfd2cd;
-  --text: #171817;
-  --text-2: #555a57;
-  --dim: #6f7673;
+  --surface-2: #f2f2f7;
+  --border: #e5e5ea;
+  --border-strong: #d1d1d6;
+  --text: #1c1c1e;
+  --text-2: #3a3a3c;
+  --dim: #8e8e93;
   --accent: #7a5a2e;
   --accent-strong: #644821;
-  --accent-soft: #f0e6d5;
-  --accent-ring: rgba(122, 90, 46, .28);
-  --on-accent: #fffaf0;
+  --accent-soft: #f2ede4;
+  --accent-ring: rgba(122, 90, 46, .22);
+  --on-accent: #ffffff;
   --gold: var(--accent);
   --gold-soft: var(--accent-soft);
-  --green: #2f6b45;
-  --green-soft: rgba(47, 107, 69, .08);
-  --red: #b3261e;
-  --red-soft: rgba(179, 38, 30, .08);
-  --code-bg: #14161a;
-  --code-text: #e6edf3;
-  --shadow-sm: 0 1px 2px rgba(23, 24, 23, .05);
-  --shadow-md: 0 8px 24px rgba(23, 24, 23, .08);
-  --shadow-lg: 0 24px 60px rgba(23, 24, 23, .14);
-  --shadow-panel: -24px 0 64px rgba(23, 24, 23, .16);
+  --green: #34c759;
+  --green-soft: rgba(52, 199, 89, .1);
+  --red: #ff3b30;
+  --red-soft: rgba(255, 59, 48, .1);
+  --code-bg: #1c1c1e;
+  --code-text: #f2f2f7;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .04);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, .08);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, .14);
+  --shadow-panel: -24px 0 64px rgba(0, 0, 0, .16);
   --radius-sm: 8px;
   --radius: 12px;
   --radius-lg: 16px;
@@ -66,15 +66,16 @@
 }
 
 html[data-theme="dark"] {
-  --bg: #0d0f11;
-  --bg-subtle: #121416;
-  --surface: #171a1d;
-  --surface-2: #1f2327;
-  --border: #2a2f34;
-  --border-strong: #3a4046;
-  --text: #f2f4f5;
-  --text-2: #b8bdc2;
-  --dim: #8d949b;
+  /* iOS 暗色：纯黑画布 + 分层石墨表面。 */
+  --bg: #000000;
+  --bg-subtle: #0a0a0a;
+  --surface: #1c1c1e;
+  --surface-2: #2c2c2e;
+  --border: #38383a;
+  --border-strong: #48484a;
+  --text: #f2f2f7;
+  --text-2: #c7c7cc;
+  --dim: #8e8e93;
   --accent: #d6b16a;
   --accent-strong: #e4c789;
   --accent-soft: #2a2418;
@@ -82,21 +83,21 @@ html[data-theme="dark"] {
   --on-accent: #17130b;
   --gold: var(--accent);
   --gold-soft: var(--accent-soft);
-  --green: #3ddc97;
-  --green-soft: rgba(61, 220, 151, .1);
-  --red: #ff6b6b;
-  --red-soft: rgba(255, 107, 107, .1);
-  --code-bg: #080a0d;
-  --code-text: #e6edf3;
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .4);
-  --shadow-md: 0 8px 24px rgba(0, 0, 0, .45);
-  --shadow-lg: 0 24px 60px rgba(0, 0, 0, .55);
-  --shadow-panel: -24px 0 64px rgba(0, 0, 0, .6);
+  --green: #30d158;
+  --green-soft: rgba(48, 209, 88, .1);
+  --red: #ff453a;
+  --red-soft: rgba(255, 69, 58, .1);
+  --code-bg: #000000;
+  --code-text: #f2f2f7;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .5);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, .55);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, .65);
+  --shadow-panel: -24px 0 64px rgba(0, 0, 0, .7);
   color-scheme: dark;
 }
 
 html[data-theme="eye"] {
-  /* 护眼：暖纸 + 低蓝光；强调色仍是同一支青铜。 */
+  /* 护眼：Pro 暖纸黄 / 低蓝光；强调色仍是同一支青铜。 */
   --bg: #f1ebde;
   --bg-subtle: #f8f3e6;
   --surface: #fbf6ea;
