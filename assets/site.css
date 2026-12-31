@@ -905,7 +905,7 @@ body.footer-visible .xlp-consult-fab { opacity: 0; pointer-events: none; transfo
 .deploy-list li::marker { color: var(--accent); font-weight: 500; }
 
 .qr-note { margin: 18px 0 0; color: var(--dim); font-size: 13px; }
-.qr-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; max-width: 520px; margin: 22px auto 0; }
+.qr-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; max-width: 360px; margin: 22px auto 0; }
 .qr-item { margin: 0; text-align: center; }
 .qr-button { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
 .qr-item img { width: 100%; max-width: 150px; margin-inline: auto; border: 1px solid var(--border); border-radius: 12px; background: #fff; }
@@ -1529,7 +1529,7 @@ body.page-legal .site-footer { margin-top: 24px; }
 
 .footer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
   .footer-col a { font-size: 12.5px; }
-  .qr-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; margin-inline: 0; gap: 8px; }
+  .qr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: none; margin-inline: 0; gap: 8px; }
   .qr-item img { max-width: 100%; }
   .qr-item figcaption { font-size: 10.5px; line-height: 1.4; }
   .cta-actions { width: 100%; }
